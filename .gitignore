@@ -1,0 +1,38 @@
+# Dart / Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# Local machine configuration
+android/local.properties
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+macos/Flutter/Generated.xcconfig
+macos/Flutter/flutter_export_environment.sh
+**/ephemeral/
+*.iml
+.idea/
+.vscode/
+
+# Native build outputs
+/android/app/debug
+/android/app/profile
+/android/app/release
+/ios/Pods/
+/macos/Pods/
+/windows/flutter/ephemeral/
+/linux/flutter/ephemeral/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.tmp
